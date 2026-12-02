@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: dedkov-school-game
+    runtime: static
+    buildCommand: echo "DEDKOV static site"
+    staticPublishPath: ./public
